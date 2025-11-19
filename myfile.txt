@@ -1,0 +1,1 @@
+typescript is something we have to learn before angular
